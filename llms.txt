@@ -11,7 +11,7 @@
 - [TheTracker](https://lilxcham.com/thetracker/): Free Windows match tracker for Dota 2, Deadlock, Counter-Strike 2, Overwatch, PUBG, Call of Duty and Valorant: live stats, an in-game overlay for Dota 2, a review of every match and pro settings presets.
 - [Encore for YouTube Music](https://lilxcham.com/youtube-music-desktop/): Free, open-source Windows app for YouTube Music (about 4 MB): listen along with friends in sync, a Discord status with a Listen along button, and a mini player.
 - [DesktopGroups](https://lilxcham.com/desktopgroups/): Free Windows 11 app that adds iPhone-style folders to the desktop: live tile icons that open a themed panel.
-- [Wirefork](https://lilxcham.com/wirefork/): Free Windows app that uses Ethernet, Wi-Fi and your phone tether at the same time and gives each game or app its own connection.
+- [LanControl](https://lilxcham.com/lancontrol/): Free Windows app that uses Ethernet, Wi-Fi and your phone tether at the same time and gives each game or app its own connection.
 - [KneeGuard](https://lilxcham.com/kneeguard/): Discord moderation bot that stops scam images, hacked-account spam, phishing, malware and disguised links. 30 days free, then $15 a month or $99 lifetime per server.
 - [MeowArcade](https://meowarcade.vercel.app/): Free browser party, board, arcade and puzzle games: one person hosts from their own tab and friends join from any device with a 4-letter code, in 10 languages.
 - Streamer Simulator: a multiplayer Roblox game set in the world of streaming, in progress
