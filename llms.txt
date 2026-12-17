@@ -1,9 +1,9 @@
 # lilxcham
 
-> lilxcham is a vibe coder and Discord community manager. This site is a portfolio of the apps, bots and games lilxcham makes, with a page, privacy policy and terms for each.
+> lilxcham is a communication and social media specialist and Discord community manager. This site is a portfolio of the apps, bots and games lilxcham makes, with a page, privacy policy and terms for each.
 
 - Discord server manager for YouTube creators since 2018
-- Customer support at csgogem.com since 2025
+- Communication and social media specialist since 2025
 - Video editor at a local television station for 1.5 years
 
 ## Projects
